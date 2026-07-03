@@ -1,0 +1,74 @@
+.link {
+  font-weight: 700;
+  background-color: pink;
+  padding: 10px 15px;
+  border-radius: 5px;
+  color: rgb(163, 66, 82);
+}
+
+.load__btn {
+  margin: 100px auto;
+  display: block;
+  background-color: green;
+  padding: 10px 15px;
+  border-radius: 5px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  transition:
+    background-color 0.3s linear,
+    color 0.3s linear,
+    transform 0.3s linear;
+}
+.load__btn:hover {
+  background-color: greenyellow;
+  color: green;
+  transform: scale(1.1);
+}
+.img {
+  display: block;
+  width: 600px;
+  margin: 300px auto;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.loaded {
+  opacity: 1;
+}
+
+/* додаткове завдання */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 15px;
+}
+
+.gallery__list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.gallery__item {
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.5s ease;
+}
+.gallery__item:hover {
+  transform: scale(1.05);
+}
+
+.gallery__title {
+  padding: 20px;
+  text-align: center;
+  color: grey;
+}
+
+.gallery__photo {
+  width: 100%;
+}
+
+.gallery__img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
